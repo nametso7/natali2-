@@ -1,597 +1,228 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>For My Natali ❤️</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#27151c">
+<title>For Natali — With Love, Nametso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --wine:#552536; --wine-dark:#27151c; --wine-deep:#1b1116;
+  --cream:#f7f0e9; --paper:#fffaf5; --gold:#c9aa7b;
+  --muted:#d9c9c3; --rose:#bd7d88;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--wine-deep);color:var(--cream);font-family:"DM Sans",sans-serif;font-weight:300}
+a{color:inherit}
+section{padding:88px 22px;position:relative;overflow:hidden}
+.wrap{width:min(100%,1050px);margin:auto}
+.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+.serif{font-family:"Playfair Display",Georgia,serif;font-weight:400}
+.hero{
+ min-height:100svh;display:grid;place-items:center;text-align:center;
+ background:radial-gradient(ellipse at 50% 25%,#794052 0%,#42202e 38%,#21141a 78%,#1b1116 100%);
+}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #c9aa7b35;border-radius:50%;width:65vw;height:65vw;max-width:700px;max-height:700px}
+.hero:after{width:80vw;height:80vw;max-width:850px;max-height:850px}
+.hero-inner{position:relative;z-index:1;max-width:720px}
+.hero .tiny-heart{color:#e7b8b5;font-size:23px;margin:25px}
+.hero h1{font-size:clamp(62px,12vw,112px);line-height:1.02;margin:18px 0;color:#fff8f1}
+.hero h1 em{color:#e4b9b4;font-weight:400}
+.hero .intro{max-width:530px;margin:20px auto;color:#eadbd5;font-size:16px;line-height:1.9}
+.btn{display:inline-block;margin-top:28px;padding:14px 25px;border:1px solid var(--gold);background:transparent;color:var(--cream);text-decoration:none;text-transform:uppercase;letter-spacing:2px;font-size:10px;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--gold);color:#24151a}
+.scroll-note{position:absolute;bottom:25px;left:0;right:0;font-size:9px;letter-spacing:3px;color:#cbb6b1}
+.intro-section{background:var(--cream);color:#33232a;text-align:center}
+.intro-section .eyebrow,.gallery .eyebrow{color:#956b54}
+h2{font-size:clamp(34px,6vw,54px);line-height:1.15;margin:17px 0 22px}
+.intro-section p{color:#6c5960}
+.copy{max-width:690px;margin:0 auto;font-size:16px;line-height:2}
+.flourish{color:#b88d69;font-size:22px;margin:22px 0}
+.gallery{background:#f1e6df;color:#302127}
+.gallery-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-top:38px;align-items:center}
+.photo-card{background:#fffaf5;padding:12px 12px 20px;box-shadow:0 16px 45px #39202b18}
+.photo-card img{display:block;width:100%;height:430px;object-fit:cover;object-position:center 30%}
+.photo-card.second img{height:340px;object-position:center 25%}
+.photo-caption{font-family:"Playfair Display",serif;font-style:italic;color:#76505a;font-size:17px;padding:16px 8px 0}
+.gallery-note{font-size:13px;color:#806e6d;line-height:1.8;margin-top:25px}
+.letter-section{background:linear-gradient(145deg,#321a25,#57293b 55%,#2b1720)}
+.letter-card{max-width:760px;margin:auto;padding:clamp(26px,6vw,58px);border:1px solid #c9aa7b75;background:#ffffff08;box-shadow:0 20px 70px #120b1025}
+.letter-card h2{color:#f2d9ce}
+.letter-card p{font-size:16px;line-height:2.05;color:#f0e2dc;margin:17px 0}
+.salutation{font-family:"Playfair Display",serif;font-size:22px;color:#e8c5b7;margin:30px 0 12px}
+.signature{font-family:"Playfair Display",serif;font-style:italic;font-size:25px;color:#e4bd91;margin-top:28px}
+.secret-wrap{text-align:center;margin-top:34px}
+.secret{display:none;max-width:600px;margin:28px auto 0;padding:25px;border-top:1px solid #c9aa7b75;border-bottom:1px solid #c9aa7b75;animation:fade .8s ease}
+.secret p{font-family:"Playfair Display",serif;font-style:italic;font-size:21px;color:#f4d5d1}
+.gallery-final{background:var(--cream);color:#34242a;text-align:center}
+.gallery-final p{color:#6e5c61}
+.final{min-height:75svh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at center,#71364a,#2a1720 72%,#1b1116)}
+.final h2{font-size:clamp(45px,9vw,82px);color:#f7e8df}
+.final p{max-width:540px;line-height:2;color:#e7d4d0}
+.final .signature{font-size:27px}
+footer{text-align:center;padding:24px 15px;background:#170e13;color:#a98b89;font-size:9px;letter-spacing:3px}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+.cinema {
+  background:linear-gradient(145deg,#1c1117,#3d1e2b);
+  text-align:center;
+}
+.cinema h2 { color:#f6e6dc; }
+.cinema-video {
+  display:block;
+  width:min(100%,780px);
+  margin:34px auto 0;
+  border:1px solid #c9aa7b85;
+  box-shadow:0 18px 60px #08050980;
+}
+.cinema-caption {
+  color:#dfc9c2;
+  margin-top:20px;
+  font-family:"Playfair Display",serif;
+  font-style:italic;
+  font-size:18px;
+}
+.opening {
+  position:fixed; inset:0; z-index:20;
+  display:grid; place-items:center;
+  padding:24px;
+  text-align:center;
+  background:radial-gradient(ellipse at center,#71364a,#24141c 78%);
+}
+.opening-card { max-width:520px; }
+.opening h1 { font-size:clamp(48px,10vw,82px); color:#fff4eb; margin:18px 0; }
+.opening p { color:#ead8d1; line-height:1.8; }
+.opening .btn { background:#c9aa7b; color:#24151a; }
+.opening.hidden { display:none; }
 
-  <style>
-    :root {
-      --wine: #4b1025;
-      --deep: #210812;
-      --rose: #9d5268;
-      --gold: #d8b77b;
-      --cream: #fff7ed;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: var(--deep);
-      color: var(--cream);
-      font-family: 'Poppins', sans-serif;
-      overflow-x: hidden;
-    }
-
-    button {
-      font-family: inherit;
-    }
-
-    .welcome {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 25px;
-      background:
-        linear-gradient(rgba(30, 5, 15, .78), rgba(30, 5, 15, .92)),
-        url("images/slow-romantic-video.gif") center/cover;
-      transition: opacity 1.2s ease, visibility 1.2s ease;
-    }
-
-    .welcome.hide {
-      opacity: 0;
-      visibility: hidden;
-    }
-
-    .welcome .small {
-      color: var(--gold);
-      letter-spacing: 5px;
-      font-size: 11px;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
-
-    .welcome h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(48px, 10vw, 90px);
-      font-weight: 400;
-      margin-bottom: 15px;
-    }
-
-    .welcome p {
-      color: #e8d4d8;
-      font-size: 13px;
-      margin-bottom: 35px;
-    }
-
-    .open-button {
-      background: transparent;
-      border: 1px solid var(--gold);
-      color: var(--gold);
-      padding: 15px 32px;
-      border-radius: 40px;
-      letter-spacing: 2px;
-      cursor: pointer;
-      transition: .3s;
-    }
-
-    .open-button:hover {
-      background: var(--gold);
-      color: var(--deep);
-    }
-
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 90px 20px;
-      background:
-        linear-gradient(rgba(35, 5, 17, .65), rgba(35, 5, 17, .95)),
-        url("images/slow-romantic-video.gif") center/cover;
-    }
-
-    .eyebrow {
-      color: var(--gold);
-      font-size: 11px;
-      letter-spacing: 5px;
-      text-transform: uppercase;
-      margin-bottom: 22px;
-    }
-
-    h1, h2, h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 400;
-    }
-
-    .hero h1 {
-      font-size: clamp(65px, 13vw, 125px);
-      line-height: .95;
-    }
-
-    .hero h1 span {
-      display: block;
-      color: var(--gold);
-      font-style: italic;
-    }
-
-    .hero .subtitle {
-      margin-top: 30px;
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      font-size: 25px;
-      color: #e8cbd3;
-    }
-
-    .scroll-note {
-      margin-top: 75px;
-      color: #c6a9b1;
-      font-size: 10px;
-      letter-spacing: 3px;
-    }
-
-    section {
-      padding: 100px 8%;
-    }
-
-    .section-heading {
-      text-align: center;
-      margin-bottom: 50px;
-    }
-
-    .section-heading h2 {
-      font-size: clamp(42px, 7vw, 65px);
-      color: var(--gold);
-    }
-
-    .section-heading p {
-      color: #cdb8bd;
-      font-size: 12px;
-      margin-top: 10px;
-    }
-
-    .story {
-      background: #2d0b18;
-    }
-
-    .story-content {
-      max-width: 760px;
-      margin: auto;
-      text-align: center;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 25px;
-      line-height: 1.8;
-      color: #f3e2e4;
-    }
-
-    .story-content .highlight {
-      color: var(--gold);
-      font-style: italic;
-    }
-
-    .gallery {
-      background: #200812;
-    }
-
-    .photo-grid {
-      max-width: 1050px;
-      margin: auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-    }
-
-    .photo-card {
-      overflow: hidden;
-      border: 1px solid rgba(216,183,123,.25);
-      background: #35101e;
-      padding: 9px;
-      transition: transform .5s ease;
-    }
-
-    .photo-card:hover {
-      transform: translateY(-7px);
-    }
-
-    .photo-card img {
-      width: 100%;
-      height: 330px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .photo-caption {
-      text-align: center;
-      padding: 15px 5px 8px;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 20px;
-      color: var(--gold);
-    }
-
-    .film {
-      background: #2d0b18;
-      text-align: center;
-    }
-
-    .film img {
-      display: block;
-      width: min(100%, 760px);
-      margin: auto;
-      border: 1px solid rgba(216,183,123,.5);
-      box-shadow: 0 15px 60px rgba(0,0,0,.4);
-    }
-
-    .film-note {
-      margin-top: 20px;
-      color: #d7bbc2;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 22px;
-      font-style: italic;
-    }
-
-    .voice {
-      text-align: center;
-      background: #200812;
-    }
-
-    .voice-card {
-      max-width: 600px;
-      margin: auto;
-      padding: 35px 25px;
-      border: 1px solid rgba(216,183,123,.35);
-      background: rgba(255,255,255,.025);
-    }
-
-    .voice-card .heart {
-      font-size: 38px;
-      margin-bottom: 15px;
-    }
-
-    .voice-card h3 {
-      font-size: 32px;
-      color: var(--gold);
-      margin-bottom: 10px;
-    }
-
-    .voice-card p {
-      font-size: 12px;
-      color: #d7bbc2;
-      margin-bottom: 25px;
-    }
-
-    audio {
-      width: 100%;
-      max-width: 420px;
-    }
-
-    .letter {
-      background:
-        linear-gradient(rgba(32,8,18,.92), rgba(32,8,18,.96)),
-        url("images/slow-romantic-video.gif") center/cover fixed;
-    }
-
-    .letter-paper {
-      max-width: 760px;
-      margin: auto;
-      padding: clamp(28px, 6vw, 65px);
-      background: #fff5e9;
-      color: #45202c;
-      box-shadow: 0 20px 70px rgba(0,0,0,.3);
-    }
-
-    .letter-paper .dear {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 35px;
-      color: #7d3049;
-      margin-bottom: 25px;
-    }
-
-    .letter-paper p {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 21px;
-      line-height: 1.8;
-      margin-bottom: 18px;
-    }
-
-    .letter-paper .signature {
-      margin-top: 30px;
-      font-size: 27px;
-      font-style: italic;
-      color: #7d3049;
-    }
-
-    .final {
-      min-height: 65vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      background: #18050d;
-    }
-
-    .final h2 {
-      color: var(--gold);
-      font-size: clamp(48px, 9vw, 85px);
-    }
-
-    .final p {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 25px;
-      margin-top: 20px;
-      color: #e6cbd2;
-    }
-
-    .final .big-heart {
-      font-size: 50px;
-      margin-top: 30px;
-      animation: heartbeat 2s infinite;
-    }
-
-    footer {
-      text-align: center;
-      background: #100309;
-      color: #a88c95;
-      padding: 25px;
-      font-size: 10px;
-      letter-spacing: 2px;
-    }
-
-    .floating-heart {
-      position: fixed;
-      bottom: -30px;
-      color: rgba(216,183,123,.4);
-      pointer-events: none;
-      animation: floatUp 9s linear forwards;
-      z-index: 2;
-    }
-
-    @keyframes floatUp {
-      to {
-        transform: translateY(-110vh) rotate(30deg);
-        opacity: 0;
-      }
-    }
-
-    @keyframes heartbeat {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.12); }
-    }
-
-    @media (max-width: 600px) {
-      section {
-        padding: 75px 6%;
-      }
-
-      .photo-card img {
-        height: 280px;
-      }
-
-      .story-content {
-        font-size: 22px;
-      }
-
-      .letter-paper p {
-        font-size: 19px;
-      }
-    }
-  </style>
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:680px){
+ section{padding:72px 18px}
+ .gallery-grid{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}
+ .photo-card img{height:390px}
+ .photo-card.second img{height:320px}
+ .letter-card{padding:28px 22px}
+}
+</style>
 </head>
-
 <body>
 
-  <!-- Opening screen -->
-  <div class="welcome" id="welcome">
-    <div class="small">A little something from my heart</div>
-    <h1>For my Natali</h1>
-    <p>Some things are too special to leave unsaid.</p>
-    <button class="open-button" onclick="openLove()">OPEN YOUR SURPRISE ♡</button>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A little something, made just for you</div>
+  <div class="tiny-heart">♡</div>
+  <h1 class="serif">Dear <em>Natali.</em></h1>
+  <div class="eyebrow">From Nametso, with love</div>
+  <p class="intro">Not every beautiful thing needs a special occasion. Sometimes, you simply deserve a reminder of how loved you are.</p>
+  <a class="btn" href="#little-things">A little surprise awaits</a>
+ </div>
+ <div class="scroll-note">SCROLL DOWN · THERE'S MORE</div>
+</section>
+
+<section class="intro-section" id="little-things">
+ <div class="wrap">
+  <div class="eyebrow">A note before you continue</div>
+  <h2 class="serif">It's the little things<br><em>that make you, you.</em></h2>
+  <div class="flourish">✦</div>
+  <p class="copy">Your smile, the sound of your voice, the way you make me laugh, and all those little moments that might seem ordinary to you. I notice them. I remember them. And somehow, they make me love you even more.</p>
+  <p class="copy">I wanted to put a few pieces of my heart into one little place, so whenever you need a reminder, you can come back here.</p>
+ </div>
+</section>
+
+<section class="gallery">
+ <div class="wrap">
+  <div class="eyebrow">A face I never get tired of seeing</div>
+  <h2 class="serif">My favourite view.</h2>
+  <div class="gallery-grid">
+   <div class="photo-card">
+    <img src="images/natali-photo-1.jpg" alt="Natali, looking handsome">
+    <div class="photo-caption">Looking good, as usual. ♡</div>
+   </div>
+   <div>
+    <div class="photo-card second">
+     <img src="images/natali-photo-2.jpg" alt="A lovely photograph of Natali">
+     <div class="photo-caption">That smile of yours.</div>
+    </div>
+    <p class="gallery-note">Every picture holds a little moment I want to remember.</p>
+   </div>
+   <div class="photo-card">
+    <img src="images/natali-photo-3.jpg" alt="Natali in a happy moment">
+    <div class="photo-caption">One of my favourite people.</div>
+   </div>
+   <div class="photo-card">
+    <img src="images/natali-photo-4.jpg" alt="Another favourite picture of Natali">
+    <div class="photo-caption">Still my favourite view. ♡</div>
+   </div>
+   <div class="photo-card">
+    <img src="images/nametso-photo.jpg" alt="Nametso">
+    <div class="photo-caption">And here's your girl, sending you love.</div>
+   </div>
   </div>
+ </div>
+</section>
 
-  <!-- Main introduction -->
-  <header class="hero">
-    <div class="eyebrow">Made with love, just for you</div>
-    <h1>My Natali <span>My favourite person.</span></h1>
-    <p class="subtitle">A little piece of my heart, made just for you.</p>
-    <div class="scroll-note">SCROLL DOWN, MY LOVE ↓</div>
-  </header>
+<section class="cinema">
+ <div class="wrap cinema-inner">
+  <div class="eyebrow">A little moment for us</div>
+  <h2 class="serif">A love that feels like home.</h2>
+  <img class="cinema-video" src="images/slow-romantic-video.gif" alt="A slow romantic scene with a red rose, candlelight and a glowing heart">
+  <p class="cinema-caption">Take your time, my love. This little moment is just for you. ♡</p>
+ </div>
+</section>
 
-  <!-- Personal message -->
-  <section class="story">
-    <div class="section-heading">
-      <div class="eyebrow">A little reminder</div>
-      <h2>Why you are special</h2>
-      <p>There are things I never want you to forget.</p>
-    </div>
+<section class="letter-section" id="letter">
+ <div class="letter-card">
+  <div class="eyebrow">A letter from my heart</div>
+  <div class="salutation">My dearest Natali,</div>
 
-    <div class="story-content">
-      I was just playing around one day, thinking about doing something
-      special for my man. And then I thought, why not create something
-      beautiful for you?
+  <p>I have been thinking about how to put my feelings into words, and honestly, I don't think there are enough words in the world to explain just how much you mean to me. But I'll try, because you deserve to hear it.</p>
 
-      <br><br>
+  <p>I love you. Not just in the big, obvious ways, but in the quiet little ways too. I love seeing your face pop up on my phone. I love hearing your voice, even when we have nothing particularly important to talk about. I love the laughter, the teasing, the conversations, and those moments when simply knowing you're there makes my day feel a little lighter.</p>
 
-      Not because I need a special occasion, but because
-      <span class="highlight">you deserve to feel loved.</span>
+  <p>I admire the man you are, Natali. I know you have your own responsibilities, your own plans, your own difficult days and things you're working towards. I may not always know exactly what is on your mind, but I want you to know that I see you, I appreciate you, and I am proud of the person you are.</p>
 
-      <br><br>
+  <p>I don't expect us to have a perfect story. Real love isn't about getting everything right every single day. It's about being genuine, being patient with each other, making room for laughter, learning as we go, and continuing to show up. I want us to keep creating memories that we'll look back on and smile about. I want the silly moments, the serious talks, the unexpected adventures, the peaceful days and all the little things in between.</p>
 
-      I want you to know that no matter what happens, I will always
-      choose you. You will always be my baby, and you will always
-      have a special place in my heart.
-    </div>
-  </section>
+  <p>Sometimes I wish I could reach through the phone, give you the longest hug, kiss your forehead and remind you in person that you are so very special to me. Until I can do that, let this little page be a reminder: somewhere, there is a girl called Nametso who thinks about you, smiles because of you, and loves you more than she probably says out loud.</p>
 
-  <!-- Photo gallery -->
-  <section class="gallery">
-    <div class="section-heading">
-      <div class="eyebrow">Little memories</div>
-      <h2>My favourite view</h2>
-      <p>Every picture holds a little piece of you.</p>
-    </div>
+  <p>Thank you for being part of my life. Thank you for the moments we've shared and for the memories still waiting for us. I hope you never feel that you have to be someone else to be loved by me. I want the real you — on your best days and on the days when life feels a little heavy.</p>
 
-    <div class="photo-grid">
-      <div class="photo-card">
-        <img src="images/natali-photo-1.jpg" alt="A favourite picture">
-        <div class="photo-caption">My favourite smile ♡</div>
-      </div>
+  <p>If I could make one wish for us, it would be that we never stop finding reasons to choose each other, to laugh together and to make each other feel appreciated. I want you to feel loved, respected, wanted and safe with me.</p>
 
-      <div class="photo-card">
-        <img src="images/natali-photo-2.jpg" alt="A special memory">
-        <div class="photo-caption">Simply you.</div>
-      </div>
+  <p>And just so we're clear, handsome: you are still my favourite notification. Don't let that get to your head, though. I still expect you to behave. 😂♡</p>
 
-      <div class="photo-card">
-        <img src="images/natali-photo-3.jpg" alt="A beautiful memory">
-        <div class="photo-caption">My handsome boy.</div>
-      </div>
+  <div class="signature">All my love, always,<br>Nametso ♡</div>
 
-      <div class="photo-card">
-        <img src="images/natali-photo-4.jpg" alt="Another favourite memory">
-        <div class="photo-caption">Always my baby.</div>
-      </div>
+  <div class="secret-wrap">
+   <button class="btn" onclick="revealSecret()">One last little thing...</button>
+   <div class="secret" id="secret">
+    <p>In case you ever forget: I am very, very fond of you. Ridiculously fond, actually. And yes, Natali, I still have a crush on you. ♡</p>
+    <div class="signature">Your girl, Nametso.</div>
+   </div>
+  </div>
+ </div>
+</section>
 
-      <div class="photo-card">
-        <img src="images/nametso-photo.jpg" alt="A picture of me">
-        <div class="photo-caption">A little piece of me, for you.</div>
-      </div>
-    </div>
-  </section>
+<section class="final">
+ <div>
+  <div class="eyebrow">If you remember only one thing</div>
+  <h2 class="serif">It will always<br><em>be you.</em></h2>
+  <p>One heart. One special person. A whole lot of love.</p>
+  <div class="signature">Yours, Nametso ♡</div>
+ </div>
+</section>
 
-  <!-- Slow romantic video -->
-  <section class="film">
-    <div class="section-heading">
-      <div class="eyebrow">Just for us</div>
-      <h2>A moment of love</h2>
-    </div>
+<footer>MADE WITH LOVE · JUST FOR NATAlI · NAMETSO ♡</footer>
 
-    <img src="images/slow-romantic-video.gif" alt="Slow romantic candlelight and roses">
-    <p class="film-note">Take your time, my love. This is for you.</p>
-  </section>
-
-  <!-- Actual voice recording -->
-  <section class="voice">
-    <div class="section-heading">
-      <div class="eyebrow">Listen closely</div>
-      <h2>A message from me</h2>
-    </div>
-
-    <div class="voice-card">
-      <div class="heart">♡</div>
-      <h3>Hear it from my heart</h3>
-      <p>Sometimes my own voice says it better than words on a screen.</p>
-
-      <audio id="myVoice" controls preload="metadata">
-        <source src="images/nametso-voice.m4a" type="audio/mp4">
-        Your browser does not support audio playback.
-      </audio>
-    </div>
-  </section>
-
-  <!-- Love letter -->
-  <section class="letter">
-    <div class="section-heading">
-      <div class="eyebrow">A letter for you</div>
-      <h2>From my heart to yours</h2>
-    </div>
-
-    <div class="letter-paper">
-      <div class="dear">My dearest Natali,</div>
-
-      <p>
-        I don't think you will ever fully understand how much you mean
-        to me. Sometimes I find myself smiling just because I am
-        thinking about you.
-      </p>
-
-      <p>
-        I know that love is not always about perfect moments. It is
-        about choosing each other, being patient, growing together
-        and staying when things are not always easy.
-      </p>
-
-      <p>
-        I want you to know that I am not here only for the good days.
-        I want to share the ordinary days with you too. I want the
-        laughter, the silly conversations, the memories and all the
-        little things that make us us.
-      </p>
-
-      <p>
-        No matter what happens, I want you to remember that you are
-        loved. You are appreciated. And you will always be my baby.
-      </p>
-
-      <p>
-        If I had to choose again, I would still choose you.
-      </p>
-
-      <div class="signature">
-        Always yours,<br>
-        Nametso ♡
-      </div>
-    </div>
-  </section>
-
-  <!-- Closing -->
-  <section class="final">
-    <div class="eyebrow">One last thing</div>
-    <h2>I love you, Mogorosi.</h2>
-    <p>Today, tomorrow and in all the days after.</p>
-    <div class="big-heart">❤️</div>
-  </section>
-
-  <footer>
-    MADE WITH LOVE BY NAMETSO · FOR NATAlI ♡
-  </footer>
-
-  <script>
-    function openLove() {
-      const welcome = document.getElementById("welcome");
-      welcome.classList.add("hide");
-
-      // The browser requires a user tap before audio can play.
-      const voice = document.getElementById("myVoice");
-      voice.playbackRate = 0.90;
-    }
-
-    // Gentle floating hearts
-    function createHeart() {
-      const heart = document.createElement("div");
-      heart.className = "floating-heart";
-      heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
-
-      heart.style.left = Math.random() * 100 + "vw";
-      heart.style.fontSize = (12 + Math.random() * 18) + "px";
-      heart.style.animationDuration = (7 + Math.random() * 5) + "s";
-
-      document.body.appendChild(heart);
-
-      setTimeout(() => heart.remove(), 12000);
-    }
-
-    setInterval(createHeart, 1800);
-  </script>
-
+<script>
+function revealSecret(){
+ const note=document.getElementById("secret");
+ note.style.display="block";
+ note.scrollIntoView({behavior:"smooth",block:"center"});
+}
+</script>
 </body>
 </html>
