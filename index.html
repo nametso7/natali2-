@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Natali ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --wine: #4b1025;
+      --deep: #210812;
+      --rose: #9d5268;
+      --gold: #d8b77b;
+      --cream: #fff7ed;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--deep);
+      color: var(--cream);
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    .welcome {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 25px;
+      background:
+        linear-gradient(rgba(30, 5, 15, .78), rgba(30, 5, 15, .92)),
+        url("images/slow-romantic-video.gif") center/cover;
+      transition: opacity 1.2s ease, visibility 1.2s ease;
+    }
+
+    .welcome.hide {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .welcome .small {
+      color: var(--gold);
+      letter-spacing: 5px;
+      font-size: 11px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .welcome h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 10vw, 90px);
+      font-weight: 400;
+      margin-bottom: 15px;
+    }
+
+    .welcome p {
+      color: #e8d4d8;
+      font-size: 13px;
+      margin-bottom: 35px;
+    }
+
+    .open-button {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 15px 32px;
+      border-radius: 40px;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .open-button:hover {
+      background: var(--gold);
+      color: var(--deep);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 90px 20px;
+      background:
+        linear-gradient(rgba(35, 5, 17, .65), rgba(35, 5, 17, .95)),
+        url("images/slow-romantic-video.gif") center/cover;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+    }
+
+    .hero h1 {
+      font-size: clamp(65px, 13vw, 125px);
+      line-height: .95;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .hero .subtitle {
+      margin-top: 30px;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 25px;
+      color: #e8cbd3;
+    }
+
+    .scroll-note {
+      margin-top: 75px;
+      color: #c6a9b1;
+      font-size: 10px;
+      letter-spacing: 3px;
+    }
+
+    section {
+      padding: 100px 8%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(42px, 7vw, 65px);
+      color: var(--gold);
+    }
+
+    .section-heading p {
+      color: #cdb8bd;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    .story {
+      background: #2d0b18;
+    }
+
+    .story-content {
+      max-width: 760px;
+      margin: auto;
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      line-height: 1.8;
+      color: #f3e2e4;
+    }
+
+    .story-content .highlight {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .gallery {
+      background: #200812;
+    }
+
+    .photo-grid {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .photo-card {
+      overflow: hidden;
+      border: 1px solid rgba(216,183,123,.25);
+      background: #35101e;
+      padding: 9px;
+      transition: transform .5s ease;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-7px);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-caption {
+      text-align: center;
+      padding: 15px 5px 8px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      color: var(--gold);
+    }
+
+    .film {
+      background: #2d0b18;
+      text-align: center;
+    }
+
+    .film img {
+      display: block;
+      width: min(100%, 760px);
+      margin: auto;
+      border: 1px solid rgba(216,183,123,.5);
+      box-shadow: 0 15px 60px rgba(0,0,0,.4);
+    }
+
+    .film-note {
+      margin-top: 20px;
+      color: #d7bbc2;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-style: italic;
+    }
+
+    .voice {
+      text-align: center;
+      background: #200812;
+    }
+
+    .voice-card {
+      max-width: 600px;
+      margin: auto;
+      padding: 35px 25px;
+      border: 1px solid rgba(216,183,123,.35);
+      background: rgba(255,255,255,.025);
+    }
+
+    .voice-card .heart {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .voice-card h3 {
+      font-size: 32px;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .voice-card p {
+      font-size: 12px;
+      color: #d7bbc2;
+      margin-bottom: 25px;
+    }
+
+    audio {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .letter {
+      background:
+        linear-gradient(rgba(32,8,18,.92), rgba(32,8,18,.96)),
+        url("images/slow-romantic-video.gif") center/cover fixed;
+    }
+
+    .letter-paper {
+      max-width: 760px;
+      margin: auto;
+      padding: clamp(28px, 6vw, 65px);
+      background: #fff5e9;
+      color: #45202c;
+      box-shadow: 0 20px 70px rgba(0,0,0,.3);
+    }
+
+    .letter-paper .dear {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 35px;
+      color: #7d3049;
+      margin-bottom: 25px;
+    }
+
+    .letter-paper p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21px;
+      line-height: 1.8;
+      margin-bottom: 18px;
+    }
+
+    .letter-paper .signature {
+      margin-top: 30px;
+      font-size: 27px;
+      font-style: italic;
+      color: #7d3049;
+    }
+
+    .final {
+      min-height: 65vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: #18050d;
+    }
+
+    .final h2 {
+      color: var(--gold);
+      font-size: clamp(48px, 9vw, 85px);
+    }
+
+    .final p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      margin-top: 20px;
+      color: #e6cbd2;
+    }
+
+    .final .big-heart {
+      font-size: 50px;
+      margin-top: 30px;
+      animation: heartbeat 2s infinite;
+    }
+
+    footer {
+      text-align: center;
+      background: #100309;
+      color: #a88c95;
+      padding: 25px;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -30px;
+      color: rgba(216,183,123,.4);
+      pointer-events: none;
+      animation: floatUp 9s linear forwards;
+      z-index: 2;
+    }
+
+    @keyframes floatUp {
+      to {
+        transform: translateY(-110vh) rotate(30deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 75px 6%;
+      }
+
+      .photo-card img {
+        height: 280px;
+      }
+
+      .story-content {
+        font-size: 22px;
+      }
+
+      .letter-paper p {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Opening screen -->
+  <div class="welcome" id="welcome">
+    <div class="small">A little something from my heart</div>
+    <h1>For my Natali</h1>
+    <p>Some things are too special to leave unsaid.</p>
+    <button class="open-button" onclick="openLove()">OPEN YOUR SURPRISE ♡</button>
+  </div>
+
+  <!-- Main introduction -->
+  <header class="hero">
+    <div class="eyebrow">Made with love, just for you</div>
+    <h1>My Natali <span>My favourite person.</span></h1>
+    <p class="subtitle">A little piece of my heart, made just for you.</p>
+    <div class="scroll-note">SCROLL DOWN, MY LOVE ↓</div>
+  </header>
+
+  <!-- Personal message -->
+  <section class="story">
+    <div class="section-heading">
+      <div class="eyebrow">A little reminder</div>
+      <h2>Why you are special</h2>
+      <p>There are things I never want you to forget.</p>
+    </div>
+
+    <div class="story-content">
+      I was just playing around one day, thinking about doing something
+      special for my man. And then I thought, why not create something
+      beautiful for you?
+
+      <br><br>
+
+      Not because I need a special occasion, but because
+      <span class="highlight">you deserve to feel loved.</span>
+
+      <br><br>
+
+      I want you to know that no matter what happens, I will always
+      choose you. You will always be my baby, and you will always
+      have a special place in my heart.
+    </div>
+  </section>
+
+  <!-- Photo gallery -->
+  <section class="gallery">
+    <div class="section-heading">
+      <div class="eyebrow">Little memories</div>
+      <h2>My favourite view</h2>
+      <p>Every picture holds a little piece of you.</p>
+    </div>
+
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="images/natali-photo-1.jpg" alt="A favourite picture">
+        <div class="photo-caption">My favourite smile ♡</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/natali-photo-2.jpg" alt="A special memory">
+        <div class="photo-caption">Simply you.</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/natali-photo-3.jpg" alt="A beautiful memory">
+        <div class="photo-caption">My handsome boy.</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/natali-photo-4.jpg" alt="Another favourite memory">
+        <div class="photo-caption">Always my baby.</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/nametso-photo.jpg" alt="A picture of me">
+        <div class="photo-caption">A little piece of me, for you.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slow romantic video -->
+  <section class="film">
+    <div class="section-heading">
+      <div class="eyebrow">Just for us</div>
+      <h2>A moment of love</h2>
+    </div>
+
+    <img src="images/slow-romantic-video.gif" alt="Slow romantic candlelight and roses">
+    <p class="film-note">Take your time, my love. This is for you.</p>
+  </section>
+
+  <!-- Actual voice recording -->
+  <section class="voice">
+    <div class="section-heading">
+      <div class="eyebrow">Listen closely</div>
+      <h2>A message from me</h2>
+    </div>
+
+    <div class="voice-card">
+      <div class="heart">♡</div>
+      <h3>Hear it from my heart</h3>
+      <p>Sometimes my own voice says it better than words on a screen.</p>
+
+      <audio id="myVoice" controls preload="metadata">
+        <source src="images/nametso-voice.m4a" type="audio/mp4">
+        Your browser does not support audio playback.
+      </audio>
+    </div>
+  </section>
+
+  <!-- Love letter -->
+  <section class="letter">
+    <div class="section-heading">
+      <div class="eyebrow">A letter for you</div>
+      <h2>From my heart to yours</h2>
+    </div>
+
+    <div class="letter-paper">
+      <div class="dear">My dearest Natali,</div>
+
+      <p>
+        I don't think you will ever fully understand how much you mean
+        to me. Sometimes I find myself smiling just because I am
+        thinking about you.
+      </p>
+
+      <p>
+        I know that love is not always about perfect moments. It is
+        about choosing each other, being patient, growing together
+        and staying when things are not always easy.
+      </p>
+
+      <p>
+        I want you to know that I am not here only for the good days.
+        I want to share the ordinary days with you too. I want the
+        laughter, the silly conversations, the memories and all the
+        little things that make us us.
+      </p>
+
+      <p>
+        No matter what happens, I want you to remember that you are
+        loved. You are appreciated. And you will always be my baby.
+      </p>
+
+      <p>
+        If I had to choose again, I would still choose you.
+      </p>
+
+      <div class="signature">
+        Always yours,<br>
+        Nametso ♡
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing -->
+  <section class="final">
+    <div class="eyebrow">One last thing</div>
+    <h2>I love you, Mogorosi.</h2>
+    <p>Today, tomorrow and in all the days after.</p>
+    <div class="big-heart">❤️</div>
+  </section>
+
+  <footer>
+    MADE WITH LOVE BY NAMETSO · FOR NATAlI ♡
+  </footer>
+
+  <script>
+    function openLove() {
+      const welcome = document.getElementById("welcome");
+      welcome.classList.add("hide");
+
+      // The browser requires a user tap before audio can play.
+      const voice = document.getElementById("myVoice");
+      voice.playbackRate = 0.90;
+    }
+
+    // Gentle floating hearts
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "floating-heart";
+      heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (12 + Math.random() * 18) + "px";
+      heart.style.animationDuration = (7 + Math.random() * 5) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 12000);
+    }
+
+    setInterval(createHeart, 1800);
+  </script>
+
+</body>
+</html>
